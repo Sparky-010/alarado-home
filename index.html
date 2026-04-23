@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Simple, accessible homepage design for modern websites. Build and deploy responsive landing pages with reusable components and a clean user experience." />
+    <meta name="author" content="Ndembeze Kangmoh" />
+    <meta name="keywords" content="simple homepage, accessible design, responsive landing page, reusable components, web design." />
+    <meta name="title" content="Simple Homepage" />
+    <link rel="icon" href="./favicon.ico" type="image/x-icon" sizes="96x96"/>
+    <title>Simple Homepage | devChallenges</title>
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      *{transition: all 300ms ease-in-out;}
+      :root{
+        --links-hover-color: #2a4dd0;
+        --main-bg-color: #f2f9fe;
+        --btn-text-color: #ffffff;
+        --heading-color: #223344;
+        --text-color: #111729;
+        --text-secondary-color: #909193;
+      }
+      body{font-family: 'Inter',sans-serif;}
+      p{color: var(--text-secondary-color);}
+      button,li{cursor: pointer;}
+      @media (max-width: 640px) {
+        nav{
+          flex-direction: column;
+          height: 100vh;
+          width: fit-content;
+          padding: 0 30px;
+          position: fixed;
+          align-content: space-around;
+          right: 0;
+          line-height: 2;
+          font-size: 1.5rem;
+        }
+        main div:nth-child(2){grid-row: 1/2;}
+      }
+    </style>
+  </head>
+  <body class="text-[var(--text-color)] bg-[var(--main-bg-color)] min-[540px]:px-5">
+    <header class="w-full flex justify-between px-3 py-2">
+      <div class="">
+        <img class="hidden" id="logo-dark" src="./logo-dark.svg" width="141" height="24" alt="alarado-logo"/>
+        <img class="" id="logo-light" src="./logo-light.svg" width="141" height="24" alt="alarado-logo"/>
+      </div>
+
+      <button type="button" class="min-[640px]:hidden relative z-10" id="menu">
+        <img id="hambuger-menu" src="./hamburger-button.svg" alt="hamburger button"/>
+      </button>
+
+      <nav class="max-[640px]:hidden max-sm:bg-[var(--main-bg-color)] min-[540px]:w-[65%] flex justify-between gap-[10%]" id="menu-items">
+        <ul class="min-[541px]:flex gap-5 justify-between max-[540px]:mt-[50px]">
+          <li class="border-b text-[var(--links-hover-color)]"><a href="#">About us</a></li>
+          <li class="hover:border-b hover:text-[var(--links-hover-color)]"><a href="#">Product</a></li>
+          <li class="hover:border-b hover:text-[var(--links-hover-color)]"><a href="#">Resource</a></li>
+          <li class="hover:border-b hover:text-[var(--links-hover-color)]"><a href="#">Contact</a></li>
+            
+        </ul>
+
+        <button class="flex gap-2 max-[540px]:mt-3 bg-[var(--text-color)] max-sm:py-1 px-1 rounded-[10px] justify-center items-center" id="switch-theme">
+          <img id="moon-icon" src="./Moon_fill_light.svg" class="rounded-full" width="24" height="24" alt="moon fill icon button"/>
+          <img id="sun-icon" src="./Sun_fill.svg" class="bg-gray-50 rounded-full" width="24" height="24" alt="sun fill icon button"/>
+        </button>
+      </nav>
+    </header>
+
+    <main class="p-5 grid grid-cols-1 min-[540px]:grid-cols-2 items-center gap-5">
+      <div>
+        <p class="text-[0.7rem] font-semibold mb-2.5 md:text-[0.6rem]">😎 SIMPLE WAY TO COMMUNICATE</p>
+        <h1 class="text-3xl font-bold leading-[1.5] mb-5 min-[540px]:text-5xl">Actions for<br>Accessibility <br>in Design</h1>
+        <p class="mb-2.5 font-semibold text-[0.9rem] md:w-[480px]">
+          The fastest way to build and deploy<br class="md:hidden"> websites with resusable
+          components.
+        </p>
+
+        <ul class="w-full font-semibold text-center mx-auto flex items-center gap-5 mb-5">
+          <li class="py-2 px-4 text-[var(--btn-text-color)] rounded-[7px] bg-[var(--links-hover-color)]">GET STARTED</li>
+          <li class="border-b text-[var(--links-hover-color)] hover:bg-[var(--links-hover-color)] hover:text-[var(--btn-text-color)]">Get live demo</li>
+        </ul>
+        
+        <div class="flex gap-3 items-center text-[0.9rem]">
+          <img src="./Done_ring_round_fill.svg" loading="lazy" width="24" height="24" alt="done ring round" />
+          <p>No credit card required</p>
+          <img src="./Done_ring_round_fill.svg" loading="lazy" width="24" height="24" alt="done ring round"/>
+          <p>No software to install</p>
+        </div>
+      </div>
+
+      <div>
+        <img src="./hero-image-simple-homepage.png" class="h-[" alt="hero image"/>
+      </div>
+
+    </main>
+    <footer class="text-center text-[0.9rem]">
+      Coded by <a href="https://Sparky-010.github.io/dev" class="text-purple-500">Ndembeze Kangmoh</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </footer>
+    <script src="./index.js"></script>
+  </body>
+</html>
